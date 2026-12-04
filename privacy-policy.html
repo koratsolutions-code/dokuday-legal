@@ -79,7 +79,7 @@
   <main>
     <p class="meta">Korat Solutions</p>
     <h1>Politica de Privacidad de DokuDay: Daily Sudoku</h1>
-    <p><strong>Fecha de entrada en vigor:</strong> 6 de julio de 2026</p>
+    <p><strong>Fecha de entrada en vigor:</strong> 4 de diciembre de 2026</p>
     <p>
       DokuDay: Daily Sudoku ("DokuDay", "la app") es una aplicacion movil de Sudoku diario operada por
       Korat Solutions. Esta politica explica que informacion se guarda, para que se usa y como puedes controlar tus datos.
@@ -87,7 +87,7 @@
     <p><strong>Contacto de privacidad:</strong> <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a></p>
 
     <div class="summary">
-      <p><strong>Resumen:</strong> Puedes usar DokuDay sin crear una cuenta. Si juegas sin cuenta, tu progreso se guarda localmente en tu dispositivo. Si conectas una cuenta, la app sincroniza tu progreso y perfil con Supabase para que puedas recuperarlos. No vendemos tus datos personales y no usamos tus datos para publicidad comportamental.</p>
+      <p><strong>Resumen:</strong> Puedes usar DokuDay sin crear una cuenta. Si juegas sin cuenta, tu progreso se guarda localmente en tu dispositivo. Si conectas una cuenta, la app sincroniza tu progreso y perfil con Neon, nuestro proveedor de autenticacion y base de datos, para que puedas recuperarlos. No vendemos tus datos personales y no usamos tus datos para publicidad comportamental.</p>
     </div>
 
     <h2>1. Informacion que guardamos</h2>
@@ -103,16 +103,16 @@
     <h3>Datos sincronizados si conectas una cuenta</h3>
     <p>Si inicias sesion o creas una cuenta, podemos sincronizar:</p>
     <ul>
-      <li>Identificador de usuario de Supabase.</li>
+      <li>Identificador de usuario de la cuenta.</li>
       <li>Email de la cuenta.</li>
-      <li>Proveedor de inicio de sesion usado, por ejemplo email, Google o Apple.</li>
+      <li>Proveedor de inicio de sesion usado, email o Google.</li>
       <li>Nombre visible y datos de perfil.</li>
       <li>Progreso, historial, estadisticas, preferencias y recompensas desbloqueadas.</li>
     </ul>
-    <p>DokuDay no guarda tu contrasena. La autenticacion la gestiona Supabase Auth.</p>
+    <p>DokuDay no guarda tu contrasena. La autenticacion la gestiona Neon Auth, que solo conserva una version cifrada (hash) de la contrasena si te registras con email.</p>
 
-    <h3>Datos de Google o Apple</h3>
-    <p>Si usas Google o Apple para iniciar sesion, esos proveedores pueden compartir la informacion necesaria para autenticarte, como tu email o identificador de cuenta, segun su configuracion y permisos.</p>
+    <h3>Datos de Google</h3>
+    <p>Si usas Google para iniciar sesion, Google puede compartir la informacion necesaria para autenticarte, como tu email o identificador de cuenta, segun su configuracion y permisos.</p>
 
     <h3>Notificaciones</h3>
     <p>Si activas recordatorios diarios, la app guarda la hora elegida y solicita permisos de notificacion al sistema operativo. Puedes desactivar los recordatorios desde Ajustes o desde la configuracion del dispositivo.</p>
@@ -133,9 +133,8 @@
     <h2>4. Servicios externos</h2>
     <p>DokuDay usa servicios externos necesarios para funcionar:</p>
     <ul>
-      <li>Supabase: autenticacion, base de datos y sincronizacion de progreso.</li>
-      <li>Google: inicio de sesion con Google, si lo activas.</li>
-      <li>Apple: inicio de sesion con Apple, si lo activas.</li>
+      <li>Neon: autenticacion (Neon Auth), base de datos y sincronizacion de progreso.</li>
+      <li>Google: inicio de sesion con Google, si lo usas, y envio de los codigos de verificacion por email.</li>
       <li>Expo y servicios nativos del dispositivo: soporte de notificaciones, permisos y funciones de app movil.</li>
     </ul>
     <p>Estos proveedores pueden procesar datos conforme a sus propias politicas.</p>
@@ -144,11 +143,11 @@
     <p>No vendemos datos personales. Podemos compartir datos solo cuando sea necesario para operar la app mediante los proveedores indicados, cumplir obligaciones legales o proteger la seguridad de DokuDay, Korat Solutions o sus usuarios.</p>
 
     <h2>6. Conservacion y eliminacion</h2>
-    <p>El progreso local permanece en tu dispositivo hasta que lo borres o elimines la app. Si tienes una cuenta, puedes eliminarla desde Ajustes. Al eliminarla, se borran el usuario y los datos sincronizados en Supabase asociados a esa cuenta, incluyendo perfil, partidas, preferencias y recompensas. La app vuelve a modo invitado.</p>
+    <p>El progreso local permanece en tu dispositivo hasta que lo borres o elimines la app. Si tienes una cuenta, puedes eliminarla desde Ajustes. Al eliminarla, se borran el usuario y los datos sincronizados en Neon asociados a esa cuenta, incluyendo perfil, partidas, preferencias y recompensas. La app vuelve a modo invitado.</p>
     <p>Puede quedar informacion limitada durante un periodo razonable si es necesaria para seguridad, cumplimiento legal o copias tecnicas de respaldo.</p>
 
     <h2>7. Seguridad</h2>
-    <p>Aplicamos medidas razonables para proteger la informacion, incluyendo autenticacion de usuario, politicas de acceso en Supabase y separacion de datos por usuario. Los datos se transmiten usando conexiones cifradas cuando se comunican con servicios externos. Ningun sistema es completamente infalible, por lo que no podemos garantizar seguridad absoluta.</p>
+    <p>Aplicamos medidas razonables para proteger la informacion, incluyendo autenticacion de usuario, politicas de acceso por usuario en la base de datos y separacion de datos por usuario. Los datos se transmiten usando conexiones cifradas cuando se comunican con servicios externos. Ningun sistema es completamente infalible, por lo que no podemos garantizar seguridad absoluta.</p>
 
     <h2>8. Menores de edad</h2>
     <p>DokuDay no esta dirigida a menores de 13 anos ni busca recolectar intencionalmente datos de menores. Si crees que un menor nos envio datos personales, contactanos para revisarlo.</p>
