@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Eliminar cuenta - DokuDay</title>
+  <title>Eliminar cuenta / Delete account - DokuDay</title>
   <style>
     :root {
       --bg: #f3f7fa;
@@ -15,6 +15,7 @@
       --danger: #ff4f64;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: Arial, Helvetica, sans-serif;
@@ -53,6 +54,28 @@
       font-size: 12px;
       margin-bottom: 24px;
     }
+    .lang {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 28px;
+      padding: 0;
+      list-style: none;
+    }
+    .lang a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #eaf1f6;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .lang a:hover { border-color: var(--mint); }
     .notice {
       border-left: 5px solid var(--danger);
       background: #fff0f2;
@@ -72,6 +95,11 @@
       text-decoration: none;
       font-weight: 800;
     }
+    .divider {
+      margin: 56px 0 40px;
+      border: 0;
+      border-top: 1px solid var(--line);
+    }
     a { color: #008ff5; }
     footer {
       margin-top: 42px;
@@ -85,56 +113,117 @@
 <body>
   <main>
     <p class="meta">Korat Solutions</p>
-    <h1>Eliminar cuenta de DokuDay</h1>
-    <p>
-      Esta pagina explica como solicitar la eliminacion de una cuenta de DokuDay: Daily Sudoku y los datos asociados.
-    </p>
-
-    <div class="notice">
-      <p><strong>Importante:</strong> DokuDay tambien permite jugar sin cuenta. Si juegas como invitado, tu progreso se guarda localmente en tu dispositivo y puedes eliminarlo borrando la app o limpiando sus datos desde la configuracion del dispositivo.</p>
-    </div>
-
-    <h2>Eliminar cuenta desde la app</h2>
-    <ol>
-      <li>Abre DokuDay.</li>
-      <li>Ve a <strong>Ajustes</strong>.</li>
-      <li>Entra al apartado de cuenta.</li>
-      <li>Toca <strong>Eliminar cuenta</strong>.</li>
-      <li>Confirma la accion.</li>
-    </ol>
-    <p>Al completar estos pasos, se elimina la cuenta y los datos sincronizados asociados a esa cuenta.</p>
-
-    <h2>Solicitar eliminacion por correo</h2>
-    <p>
-      Si no puedes acceder a la app, escribe a
-      <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>
-      desde el correo asociado a tu cuenta e incluye el asunto:
-      <strong>Eliminar cuenta DokuDay</strong>.
-    </p>
-    <p>
-      <a class="button" href="mailto:koratsolutions@gmail.com?subject=Eliminar%20cuenta%20DokuDay">Solicitar eliminacion por correo</a>
-    </p>
-
-    <h2>Datos que se eliminan</h2>
-    <ul>
-      <li>Cuenta de usuario asociada al correo.</li>
-      <li>Perfil, nombre visible y preferencias sincronizadas.</li>
-      <li>Progreso, historial, estadisticas, rachas y recompensas sincronizadas.</li>
+    <ul class="lang">
+      <li><a href="#es" hreflang="es">Español</a></li>
+      <li><a href="#en" hreflang="en">English</a></li>
     </ul>
 
-    <h2>Datos que pueden conservarse temporalmente</h2>
-    <p>
-      Puede conservarse informacion limitada durante un periodo razonable si es necesaria para seguridad, cumplimiento legal o copias tecnicas de respaldo. Esta informacion no se usa para publicidad ni se vende a terceros.
-    </p>
+    <section id="es" lang="es">
+      <h1>Eliminar cuenta de DokuDay</h1>
+      <p>
+        Esta página explica cómo solicitar la eliminación de una cuenta de DokuDay: Daily Sudoku y los datos asociados.
+      </p>
 
-    <h2>Contacto</h2>
-    <p>
-      Para preguntas sobre privacidad o eliminacion de datos, contacta a
-      <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>.
-    </p>
+      <div class="notice">
+        <p><strong>Importante:</strong> DokuDay también permite jugar sin cuenta. Si juegas como invitado, tu progreso se guarda localmente en tu dispositivo y puedes eliminarlo borrando la app o limpiando sus datos desde la configuración del dispositivo.</p>
+      </div>
+
+      <h2>Eliminar cuenta desde la app</h2>
+      <ol>
+        <li>Abre DokuDay.</li>
+        <li>Ve a <strong>Ajustes</strong>.</li>
+        <li>Entra al apartado de cuenta.</li>
+        <li>Toca <strong>Eliminar cuenta</strong>.</li>
+        <li>Confirma la acción.</li>
+      </ol>
+      <p>Al completar estos pasos, se eliminan la cuenta y los datos sincronizados asociados a esa cuenta. También se limpia el progreso guardado en ese dispositivo.</p>
+
+      <h2>Solicitar eliminación por correo</h2>
+      <p>
+        Si no puedes acceder a la app, escribe a
+        <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>
+        desde el correo asociado a tu cuenta e incluye el asunto:
+        <strong>Eliminar cuenta DokuDay</strong>.
+      </p>
+      <p>
+        <a class="button" href="mailto:koratsolutions@gmail.com?subject=Eliminar%20cuenta%20DokuDay">Solicitar eliminación por correo</a>
+      </p>
+
+      <h2>Datos que se eliminan</h2>
+      <ul>
+        <li>Cuenta de usuario asociada al correo.</li>
+        <li>Perfil, nombre visible y preferencias sincronizadas.</li>
+        <li>Progreso, historial, estadísticas, rachas y recompensas sincronizadas.</li>
+      </ul>
+
+      <h2>Datos que pueden conservarse temporalmente</h2>
+      <p>
+        Puede conservarse información limitada durante un periodo razonable si es necesaria para seguridad, cumplimiento legal o copias técnicas de respaldo. Esta información no se usa para publicidad ni se vende a terceros.
+      </p>
+
+      <h2>Contacto</h2>
+      <p>
+        Para preguntas sobre privacidad o eliminación de datos, contacta a
+        <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <section id="en" lang="en">
+      <h1>Delete your DokuDay account</h1>
+      <p>
+        This page explains how to request the deletion of a DokuDay: Daily Sudoku account and its associated data.
+      </p>
+
+      <div class="notice">
+        <p><strong>Important:</strong> You can also play DokuDay without an account. If you play as a guest, your progress is stored locally on your device, and you can delete it by uninstalling the app or clearing its data in your device settings.</p>
+      </div>
+
+      <h2>Delete your account in the app</h2>
+      <ol>
+        <li>Open DokuDay.</li>
+        <li>Go to <strong>Settings</strong>.</li>
+        <li>Find the account section.</li>
+        <li>Tap <strong>Delete account</strong>.</li>
+        <li>Confirm the action.</li>
+      </ol>
+      <p>When you complete these steps, the account and the synced data associated with it are deleted. The progress stored on that device is also cleared.</p>
+
+      <h2>Request deletion by email</h2>
+      <p>
+        If you cannot access the app, write to
+        <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>
+        from the email address associated with your account and use the subject:
+        <strong>Delete DokuDay account</strong>.
+      </p>
+      <p>
+        <a class="button" href="mailto:koratsolutions@gmail.com?subject=Delete%20DokuDay%20account">Request deletion by email</a>
+      </p>
+
+      <h2>Data that is deleted</h2>
+      <ul>
+        <li>The user account associated with the email address.</li>
+        <li>Synced profile, display name, and preferences.</li>
+        <li>Synced progress, history, statistics, streaks, and rewards.</li>
+      </ul>
+
+      <h2>Data that may be kept temporarily</h2>
+      <p>
+        Limited information may be kept for a reasonable period if it is needed for security, legal compliance, or technical backups. This information is not used for advertising or sold to third parties.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For questions about privacy or data deletion, contact
+        <a href="mailto:koratsolutions@gmail.com">koratsolutions@gmail.com</a>.
+      </p>
+    </section>
 
     <footer>
-      © Korat Solutions - DokuDay: Daily Sudoku
+      © Korat Solutions - DokuDay: Daily Sudoku ·
+      <a href="./privacy-policy.html">Política de privacidad / Privacy Policy</a> ·
+      <a href="./index.html">Legal</a>
     </footer>
   </main>
 </body>

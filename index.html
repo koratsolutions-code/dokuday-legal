@@ -53,7 +53,6 @@
       margin: 20px 0 28px;
     }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .actions a { margin-left: 0 !important; }
     a {
       display: inline-flex;
       align-items: center;
@@ -68,6 +67,13 @@
       font-size: 16px;
     }
     a:hover { background: #0b3b5c; }
+    a.alt { background: #eaf1f6; color: var(--text); }
+    a.alt:hover { background: #d8e2ea; }
+    .second {
+      margin-top: 36px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
     footer {
       margin-top: 32px;
       color: var(--muted);
@@ -79,14 +85,26 @@
   <main>
     <div class="brand">Korat Solutions</div>
     <h1>DokuDay</h1>
-    <p>
-      Documentos legales y de privacidad para DokuDay: Daily Sudoku. Aqui encuentras la politica de privacidad, los terminos de uso y la eliminacion de cuenta.
-    </p>
-    <div class="actions">
-    <a href="./privacy-policy.html">Ver politica de privacidad</a>
-    <a href="./terms.html" style="margin-left: 12px; background: #eaf1f6; color: #082e49;">Ver terminos de uso</a>
-    <a href="./account-deletion.html" style="margin-left: 12px; background: #eaf1f6; color: #082e49;">Eliminar cuenta</a>
-    </div>
+    <section lang="es">
+      <p>
+        Documentos legales y de privacidad de DokuDay: Daily Sudoku. Aquí encuentras la política de privacidad, los términos de uso y la eliminación de cuenta.
+      </p>
+      <div class="actions">
+        <a href="./privacy-policy.html#es">Política de privacidad</a>
+        <a class="alt" href="./terms.html#es">Términos de uso</a>
+        <a class="alt" href="./account-deletion.html#es">Eliminar cuenta</a>
+      </div>
+    </section>
+    <section class="second" lang="en">
+      <p>
+        Legal and privacy documents for DokuDay: Daily Sudoku. Here you can find the privacy policy, the terms of use, and account deletion.
+      </p>
+      <div class="actions">
+        <a href="./privacy-policy.html#en">Privacy Policy</a>
+        <a class="alt" href="./terms.html#en">Terms of Use</a>
+        <a class="alt" href="./account-deletion.html#en">Delete account</a>
+      </div>
+    </section>
     <footer>© Korat Solutions - DokuDay: Daily Sudoku</footer>
   </main>
 </body>
